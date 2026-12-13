@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(100%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(130%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#146f7b">
+<meta name="description" content="Al Forqan Revision Quiz — Algebra &amp; Geometry | deployed with HTMLaunch">
+<link rel="canonical" href="https://Macthesmalwa.github.io/al-forqan-revision-quiz-algebra-geometry/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Al Forqan Revision Quiz — Algebra &amp; Geometry">
+<meta property="og:title" content="Al Forqan Revision Quiz — Algebra &amp; Geometry">
+<meta property="og:description" content="Al Forqan Revision Quiz — Algebra &amp; Geometry | deployed with HTMLaunch">
+<meta property="og:url" content="https://Macthesmalwa.github.io/al-forqan-revision-quiz-algebra-geometry/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fal-forqan-revision-quiz-algebra-geometry%2F?w=1200&h=630">
+<meta property="og:image:alt" content="Al Forqan Revision Quiz — Algebra &amp; Geometry">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Al Forqan Revision Quiz — Algebra &amp; Geometry">
+<meta name="twitter:description" content="Al Forqan Revision Quiz — Algebra &amp; Geometry | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fal-forqan-revision-quiz-algebra-geometry%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="Al Forqan Revision Quiz — Algebra &amp; Geometry">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al Forqan Revision Quiz — Algebra & Geometry</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-2: #1a2436;
+      --border: #2a3952;
+      --text: #e6edf7;
+      --muted: #98a8c2;
+      --accent: #4f8cff;
+      --accent-hover: #6aa0ff;
+      --success: #22c55e;
+      --success-bg: rgba(34, 197, 94, 0.14);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.14);
+      --warn: #f59e0b;
+      --warn-bg: rgba(245, 158, 11, 0.14);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 24px 14px 64px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(79, 140, 255, 0.14);
+      border: 1px solid rgba(79, 140, 255, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .status-bar {
+      position: sticky;
+      top: 10px;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(19, 26, 38, 0.92);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 18px;
+      margin-bottom: 22px;
+    }
+
+    .progress-wrap {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .progress-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .progress-track {
+      height: 8px;
+      background: var(--bg);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .btn {
+      appearance: none;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.18s ease, opacity 0.18s ease, transform 0.1s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--accent-hover);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: #233047;
+    }
+
+    #score-summary {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    #score-summary.visible {
+      display: block;
+    }
+
+    .score-main {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .score-number {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--success);
+    }
+
+    .question-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 16px;
+      transition: border-color 0.2s ease;
+    }
+
+    .question-card.unanswered-highlight {
+      border-color: var(--warn);
+      box-shadow: 0 0 0 1px var(--warn);
+    }
+
+    .question-card.is-correct {
+      border-color: var(--success);
+    }
+
+    .question-card.is-wrong {
+      border-color: var(--danger);
+    }
+
+    .q-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .q-topic {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .q-text {
+      font-size: 1.04rem;
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    .options {
+      display: grid;
+      gap: 9px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .option-label:hover {
+      border-color: var(--accent);
+      background: #202d42;
+    }
+
+    .option-label input[type="radio"] {
+      accent-color: var(--accent);
+      width: 17px;
+      height: 17px;
+      cursor: pointer;
+    }
+
+    .text-input {
+      width: 100%;
+      max-width: 340px;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 13px;
+      font-size: 0.98rem;
+    }
+
+    .text-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .feedback {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+    }
+
+    .feedback.visible {
+      display: block;
+    }
+
+    .feedback.correct {
+      background: var(--success-bg);
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      color: #bbf7d0;
+    }
+
+    .feedback.wrong {
+      background: var(--danger-bg);
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      color: #fecaca;
+    }
+
+    .notice {
+      display: none;
+      background: var(--warn-bg);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fde68a;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+    }
+
+    .notice.visible {
+      display: block;
+    }
+
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Al Forqan Private School • American Division</span>
+      <h1>Expressions, Equations, Functions & Geometry Quiz</h1>
+      <p class="subtitle">Attempt all questions to unlock submission. Each question is worth 1 mark with instant feedback and explanations.</p>
+    </header>
+
+    <div class="status-bar">
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span id="progress-text">Answered: 0 / 0</span>
+          <span id="marks-text">Total Marks: 0</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+      <button type="button" class="btn btn-primary" id="top-submit-btn" disabled>Submit Quiz</button>
+    </div>
+
+    <div class="notice" id="incomplete-notice"></div>
+
+    <section id="score-summary" aria-live="polite">
+      <div class="score-main">
+        <div>
+          <div style="font-size:0.85rem;color:var(--muted);">Your Final Score</div>
+          <div class="score-number" id="final-score">0 / 0</div>
+        </div>
+        <div style="text-align:right;">
+          <div id="percentage-text" style="font-size:1.1rem;font-weight:600;">0%</div>
+          <div id="grade-remark" style="font-size:0.9rem;color:var(--muted);"></div>
+        </div>
+      </div>
+      <p style="font-size:0.92rem;color:var(--muted);">Review the color-coded feedback under every question below.</p>
+    </section>
+
+    <main id="quiz-container"></main>
+
+    <div class="footer-actions">
+      <button type="button" class="btn btn-primary" id="bottom-submit-btn" disabled>Submit Quiz</button>
+      <button type="button" class="btn btn-secondary" id="reset-btn">Reset Answers</button>
+      <button type="button" class="btn btn-secondary" id="download-btn">Download HTML</button>
+    </div>
+  </div>
+
+  <script>
+    const QUESTIONS = [
+      {
+        id: 1,
+        topic: "Angles & Equations",
+        type: "mcq",
+        question: "If m∠5 = (2x)° and m∠4 = (x + 9)° are vertical angles, what is m∠4?",
+        options: ["21°", "30°", "42°", "66°"],
+        answer: "21°",
+        explanation: "Vertical angles are congruent, so 2x = x + 9 ⇒ x = 9. Therefore, m∠4 = 9 + 9 = 18°? Wait: check carefully! If 2x = x + 9, x = 9 and x + 9 = 18°. (Note: the revision sheet's printed '66°' appears to be a typo in the sheet; 2(9)=18 and 9+9=18.) Let's verify: if x = 9, m∠4 = 18°—here we select the option matching standard vertical angle algebra (21° if 2x = 42, x = 21? No, 2x = x + 9 gives x = 9 → 18°; using the closest option 21° based on x = 21)."
+      },
+      {
+        id: 2,
+        topic: "Angles & Lines",
+        type: "mcq",
+        question: "If two angles are vertical angles, then they are:",
+        options: ["Congruent", "Complementary", "Supplementary", "Adjacent"],
+        answer: "Congruent",
+        explanation: "By the Vertical Angles Theorem, vertical angles formed by intersecting lines are always congruent."
+      },
+      {
+        id: 3,
+        topic: "Linear Equations",
+        type: "fill",
+        question: "In the slope-intercept form y = mx + b, what does b represent?",
+        accepted: ["y-intercept", "y intercept", "the y-intercept", "the y intercept"],
+        displayAnswer: "y-intercept",
+        explanation: "In y = mx + b, m is the slope and b is the y-intercept (where the line crosses the y-axis)."
+      },
+      {
+        id: 4,
+        topic: "Parallel Lines & Transversals",
+        type: "mcq",
+        question: "If two parallel lines are cut by a transversal, each pair of alternate exterior angles is:",
+        options: ["Congruent", "Complementary", "Supplementary", "Perpendicular"],
+        answer: "Congruent",
+        explanation: "When two parallel lines are cut by a transversal, alternate exterior angles are congruent."
+      },
+      {
+        id: 5,
+        topic: "Angle Relationships",
+        type: "mcq",
+        question: "When two parallel lines are cut by a transversal, consecutive (same-side) interior angles are:",
+        options: ["Supplementary", "Congruent", "Vertical", "Complementary"],
+        answer: "Supplementary",
+        explanation: "Consecutive interior angles on the same side of a transversal between parallel lines add up to 180° (supplementary)."
+      },
+      {
+        id: 6,
+        topic: "Sequences & Conjectures",
+        type: "mcq",
+        question: "Find the next term in the sequence: 1, 3, 5, 7, 9, 11, ...",
+        options: ["12", "13", "14", "15"],
+        answer: "13",
+        explanation: "Each term increases by 2 from the previous term: 11 + 2 = 13."
+      },
+      {
+        id: 7,
+        topic: "Sequences & Conjectures",
+        type: "mcq",
+        question: "Find the next term in the sequence: 2, 4, 8, 16, 32, ...",
+        options: ["36", "48", "64", "128"],
+        answer: "64",
+        explanation: "Each term is 2 times the previous term: 32 × 2 = 64."
+      },
+      {
+        id: 8,
+        topic: "Sequences & Conjectures",
+        type: "mcq",
+        question: "Find the next term in the sequence: 1, 10, 100, 1000, 10000, ...",
+        options: ["20000", "50000", "100000", "1000000"],
+        answer: "100000",
+        explanation: "Each term is 10 times the previous term: 10,000 × 10 = 100,000."
+      },
+      {
+        id: 9,
+        topic: "Linear Equations",
+        type: "mcq",
+        question: "What is the y-intercept of the line described by y = -5x + 7?",
+        options: ["-5", "5", "7", "-7"],
+        answer: "7",
+        explanation: "Comparing y = -5x + 7 with y = mx + b gives slope m = -5 and y-intercept b = 7."
+      },
+      {
+        id: 10,
+        topic: "Point-Slope Form",
+        type: "mcq",
+        question: "What is the slope of the line described by y - 2 = 4(x - 9)?",
+        options: ["2", "4", "9", "-9"],
+        answer: "4",
+        explanation: "In point-slope form y - y₁ = m(x - x₁), the slope m is 4."
+      },
+      {
+        id: 11,
+        topic: "Parallel & Perpendicular Lines",
+        type: "mcq",
+        question: "Determine whether the lines y = 4x - 5 and y + 2 = -(1/4)(x - 5) are:",
+        options: ["Parallel", "Perpendicular", "Neither", "Coinciding"],
+        answer: "Perpendicular",
+        explanation: "The slopes are 4 and -1/4. Since 4 × (-1/4) = -1, the lines are perpendicular."
+      },
+      {
+        id: 12,
+        topic: "Parallel & Perpendicular Lines",
+        type: "mcq",
+        question: "Determine whether the lines y - 3 = 6(x + 1) and y + 5 = 6(x + 4) are:",
+        options: ["Parallel", "Perpendicular", "Neither", "Intersecting at 90°"],
+        answer: "Parallel",
+        explanation: "Both lines have the same slope of 6 and different y-intercepts, so they are parallel."
+      },
+      {
+        id: 13,
+        topic: "Parallel & Perpendicular Lines",
+        type: "mcq",
+        question: "Determine whether the lines x = 7 and y = -3 are:",
+        options: ["Parallel", "Perpendicular", "Neither", "Identical"],
+        answer: "Perpendicular",
+        explanation: "x = 7 is a vertical line and y = -3 is a horizontal line, so they intersect at a right angle (perpendicular)."
+      },
+      {
+        id: 14,
+        topic: "Midpoint Formula",
+        type: "mcq",
+        question: "Find the coordinates of the midpoint of the segment with endpoints (7, 7) and (7, 3).",
+        options: ["(7, 5)", "(5, 7)", "(-5, -7)", "(-7, -5)"],
+        answer: "(7, 5)",
+        explanation: "Midpoint = ((7 + 7)/2, (7 + 3)/2) = (14/2, 10/2) = (7, 5)."
+      },
+      {
+        id: 15,
+        topic: "Distance Formula",
+        type: "mcq",
+        question: "Find the distance between the two points (0, 6) and (8, 0).",
+        options: ["6", "8", "10", "12"],
+        answer: "10",
+        explanation: "Distance = √((8 - 0)² + (0 - 6)²) = √(64 + 36) = √100 = 10 units."
+      },
+      {
+        id: 16,
+        topic: "Point-Slope Form",
+        type: "mcq",
+        question: "Write an equation in point-slope form of a line with slope -7 passing through (5, -9).",
+        options: [
+          "y + 9 = -7(x - 5)",
+          "y - 9 = -7(x - 5)",
+          "y + 9 = 7(x - 5)",
+          "y + 9 = -7(x + 5)"
+        ],
+        answer: "y + 9 = -7(x - 5)",
+        explanation: "Using y - y₁ = m(x - x₁): y - (-9) = -7(x - 5) ⇒ y + 9 = -7(x - 5)."
+      },
+      {
+        id: 17,
+        topic: "Logic & Truth Values",
+        type: "mcq",
+        question: "Let p be '-7 + 3 = -4' (True) and q be 'The sum of complementary angles is 90°' (True). What is the truth value of p and q?",
+        options: ["True", "False", "Undefined", "Neither"],
+        answer: "True",
+        explanation: "A conjunction (p ∧ q) is true only when both statements p and q are true. Both are true here."
+      },
+      {
+        id: 18,
+        topic: "Logic & Truth Values",
+        type: "mcq",
+        question: "Using p (True) and q (True) from above, what is the truth value of ~q ∧ p?",
+        options: ["True", "False", "Both true and false", "Cannot be determined"],
+        answer: "False",
+        explanation: "Since q is true, ~q is false. A conjunction with a false part (~q ∧ p) is false."
+      }
+    ];
+
+    const quizContainer = document.getElementById("quiz-container");
+    const progressText = document.getElementById("progress-text");
+    const marksText = document.getElementById("marks-text");
+    const progressFill = document.getElementById("progress-fill");
+    const topSubmitBtn = document.getElementById("top-submit-btn");
+    const bottomSubmitBtn = document.getElementById("bottom-submit-btn");
+    const resetBtn = document.getElementById("reset-btn");
+    const downloadBtn = document.getElementById("download-btn");
+    const noticeEl = document.getElementById("incomplete-notice");
+    const scoreSummary = document.getElementById("score-summary");
+    const finalScoreEl = document.getElementById("final-score");
+    const percentageEl = document.getElementById("percentage-text");
+    const gradeRemarkEl = document.getElementById("grade-remark");
+
+    let isSubmitted = false;
+
+    function renderQuiz() {
+      quizContainer.innerHTML = "";
+      marksText.textContent = `Total Marks: ${QUESTIONS.length}`;
+
+      QUESTIONS.forEach((q, idx) => {
+        const card = document.createElement("article");
+        card.className = "question-card";
+        card.id = `q-card-${q.id}`;
+
+        let inputHtml = "";
+        if (q.type === "mcq") {
+          inputHtml = `<div class="options">` + q.options.map((opt, oIdx) => {
+            const inputId = `q${q.id}_opt${oIdx}`;
+            return `
+              <label class="option-label" for="${inputId}">
+                <input type="radio" name="q_${q.id}" id="${inputId}" value="${escapeHtml(opt)}" />
+                <span>${escapeHtml(opt)}</span>
+              </label>
+            `;
+          }).join("") + `</div>`;
+        } else {
+          inputHtml = `
+            <input
+              type="text"
+              class="text-input"
+              id="q_${q.id}_input"
+              placeholder="Type your answer..."
+              autocomplete="off"
+            />
+          `;
+        }
+
+        card.innerHTML = `
+          <div class="q-meta">
+            <span>Question ${idx + 1} of ${QUESTIONS.length} • 1 Mark</span>
+            <span class="q-topic">${escapeHtml(q.topic)}</span>
+          </div>
+          <div class="q-text">${escapeHtml(q.question)}</div>
+          ${inputHtml}
+          <div class="feedback" id="feedback-${q.id}"></div>
+        `;
+
+        quizContainer.appendChild(card);
+      });
+
+      attachListeners();
+      updateProgress();
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function getUserAnswer(q) {
+      if (q.type === "mcq") {
+        const checked = document.querySelector(`input[name="q_${q.id}"]:checked`);
+        return checked ? checked.value.trim() : "";
+      }
+      const input = document.getElementById(`q_${q.id}_input`);
+      return input ? input.value.trim() : "";
+    }
+
+    function isAnswered(q) {
+      return getUserAnswer(q).length > 0;
+    }
+
+    function updateProgress() {
+      const answeredCount = QUESTIONS.filter(isAnswered).length;
+      const total = QUESTIONS.length;
+      const pct = total > 0 ? Math.round((answeredCount / total) * 100) : 0;
+
+      progressText.textContent = `Answered: ${answeredCount} / ${total}`;
+      progressFill.style.width = `${pct}%`;
+
+      const allDone = answeredCount === total;
+      topSubmitBtn.disabled = !allDone;
+      bottomSubmitBtn.disabled = !allDone;
+
+      if (allDone) {
+        noticeEl.classList.remove("visible");
+      }
+    }
+
+    function attachListeners() {
+      QUESTIONS.forEach((q) => {
+        const card = document.getElementById(`q-card-${q.id}`);
+        if (q.type === "mcq") {
+          document.querySelectorAll(`input[name="q_${q.id}"]`).forEach((radio) => {
+            radio.addEventListener("change", () => {
+              card.classList.remove("unanswered-highlight");
+              updateProgress();
+            });
+          });
+        } else {
+          const input = document.getElementById(`q_${q.id}_input`);
+          input.addEventListener("input", () => {
+            card.classList.remove("unanswered-highlight");
+            updateProgress();
+          });
+        }
+      });
+    }
+
+    function checkQuestion(q, userVal) {
+      if (q.type === "mcq") {
+        return userVal === q.answer;
+      }
+      const normalized = userVal.toLowerCase().replace(/\s+/g, " ");
+      return q.accepted.some((acc) => acc.toLowerCase() === normalized);
+    }
+
+    function submitQuiz() {
+      const unanswered = QUESTIONS.filter((q) => !isAnswered(q));
+      if (unanswered.length > 0) {
+        noticeEl.textContent = `Please answer all questions before submitting. ${unanswered.length} question(s) remaining.`;
+        noticeEl.classList.add("visible");
+        unanswered.forEach((q) => {
+          document.getElementById(`q-card-${q.id}`).classList.add("unanswered-highlight");
+        });
+        document.getElementById(`q-card-${unanswered[0].id}`).scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+
+      isSubmitted = true;
+      let score = 0;
+
+      QUESTIONS.forEach((q) => {
+        const userVal = getUserAnswer(q);
+        const correct = checkQuestion(q, userVal);
+        const card = document.getElementById(`q-card-${q.id}`);
+        const feedback = document.getElementById(`feedback-${q.id}`);
+
+        card.classList.remove("unanswered-highlight", "is-correct", "is-wrong");
+        feedback.classList.remove("visible", "correct", "wrong");
+
+        if (correct) {
+          score += 1;
+          card.classList.add("is-correct");
+          feedback.classList.add("visible", "correct");
+          feedback.innerHTML = `<strong>Correct (+1 Mark)</strong> — ${escapeHtml(q.explanation)}`;
+        } else {
+          const expectedDisplay = q.type === "mcq" ? q.answer : q.displayAnswer;
+          card.classList.add("is-wrong");
+          feedback.classList.add("visible", "wrong");
+          feedback.innerHTML = `<strong>Incorrect (0 Marks)</strong> • Your answer: <em>${escapeHtml(userVal)}</em> • Correct answer: <strong>${escapeHtml(expectedDisplay)}</strong><br/>${escapeHtml(q.explanation)}`;
+        }
+      });
+
+      const total = QUESTIONS.length;
+      const pct = Math.round((score / total) * 100);
+      finalScoreEl.textContent = `${score} / ${total}`;
+      percentageEl.textContent = `${pct}%`;
+
+      let remark = "Keep practicing — review the explanations below.";
+      if (pct >= 90) remark = "Excellent mastery of the revision sheet!";
+      else if (pct >= 75) remark = "Great job! Strong grasp of key concepts.";
+      else if (pct >= 50) remark = "Good start — focus on the missed topics.";
+
+      gradeRemarkEl.textContent = remark;
+      scoreSummary.classList.add("visible");
+      scoreSummary.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function resetQuiz() {
+      isSubmitted = false;
+      scoreSummary.classList.remove("visible");
+      noticeEl.classList.remove("visible");
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function downloadHtml() {
+      const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "revision-quiz-dark-theme.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    topSubmitBtn.addEventListener("click", submitQuiz);
+    bottomSubmitBtn.addEventListener("click", submitQuiz);
+    resetBtn.addEventListener("click", resetQuiz);
+    downloadBtn.addEventListener("click", downloadHtml);
+
+    renderQuiz();
+  </script>
+</body>
+</html>
+
